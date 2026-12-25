@@ -28,6 +28,11 @@
 - GitHub：api.github.com/meta web 大段
 - Azure/Akamai/Meta/Apple：RIPEstat BGP 公告前缀子集（AS8075/AS20940/AS32934/AS714）
 
+## 版本
+
+- v1.1（code2）：修复代理开着测出全0ms——延迟<3ms标记疑似本地拦截，占比>50%判定代理拦截（红色横幅、延迟列显示「拦截」、下载标注经代理）；开测前多路代理检测（VPN传输/隧道网卡/系统代理）；下载失败显示中文原因；每家加用途标注
+- v1.0（code1）：首版，10家延迟+下载测速三档
+
 ## 工程
 
 - 包名 `com.lijun.overseasspeed`，原生 Kotlin 零第三方依赖，minSdk 26 / target 34
